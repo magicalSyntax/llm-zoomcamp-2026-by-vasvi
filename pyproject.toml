@@ -1,0 +1,17 @@
+[project]
+name = "llm-zoomcamp-2026-by-vasvi"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Vasvi Patel", email = "trixy1395@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+llm-zoomcamp-2026-by-vasvi = "llm_zoomcamp_2026_by_vasvi:main"
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
